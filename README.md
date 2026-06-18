@@ -1,6 +1,6 @@
 # meeting-brief-generator
 
-A Python CLI tool for turning B2B meeting context and web research into a practical sales meeting brief.
+AI-powered B2B sales meeting brief generator — turns a company name and meeting context into a structured research brief using OpenAI and Tavily.
 
 ## Why I Built It
 
@@ -154,36 +154,46 @@ Prospect company: Fortus
 Meeting context: Preparing for a call about sales process, gate automation, customer needs, and possible growth priorities.
 ```
 
-## Sample Generated Brief
+## Real Example Output
 
-The output is a Markdown brief. A shortened example looks like this:
+Below is a shortened excerpt from a real generated Fortus brief:
 
 ```markdown
-# Sales Meeting Brief: Acme Ltd
+# Pre-Meeting Brief: fortus
 
-## 1. Meeting objective
-Prepare for a discovery call focused on sales process, CRM quality, and follow-up gaps.
+## 1. Meeting goal
+Prepare for a sales advisor interview focused on Fortus's gate automation division. Gain a clear understanding of Fortus's gate automation business, market context, customer needs, company positioning, and relevant sales challenges.
 
-## 2. Prospect snapshot
-- Acme Ltd appears to sell B2B services to mid-market companies.
-- Current research suggests the company is active in several regional markets.
-- Some details are missing from the available search results.
+## 2. Company snapshot
+- Fortus is a security distributor and integrator in Ireland and the UK, with experience across gate automation, CCTV, fire safety, access control, intruder alarms, and locks.
+- The gate automation division, branded Fortus Gate Automation, provides automated gate solutions including sliding gates, swing gates, and barrier systems.
+- The company appears to support installer partners with local stock, training, technical support, and product guidance.
 
-## 6. Likely pain points
-- Inconsistent follow-up after first meetings
-- Poor CRM data quality
-- Limited visibility across active opportunities
+## 5. Likely priorities
+- Strengthening the installer partner network.
+- Growing sales by matching products to client needs.
+- Providing strong pre-sales and post-sales technical support.
+- Building trust through honest advice and reliable product support.
 
-## 8. Discovery questions
-- How are new leads currently captured and assigned?
-- Where do follow-ups most often get missed?
-- What CRM fields are actually used by the sales team?
+## 6. Likely pain points or buying triggers
+- Customers want assurance around durability and ease of installation.
+- Commercial and industrial customers may have stronger security and access control requirements.
+- Buyers may need reliable after-sales support for maintenance, troubleshooting, and upgrades.
 
-## 12. Risks, uncertainties, or weak claims
-- Revenue, headcount, and current tooling were not confirmed from the search results.
+## 8. Smart questions to ask
+- How does Fortus tailor its sales approach across residential, commercial, and industrial gate automation segments?
+- How does Fortus support Sales Advisors when technical objections come up during the sales cycle?
+- What feedback do installers give most often about customer needs in gate automation?
 
-## 13. Sources
-- Source URLs are listed here when available.
+## 9. Risks, uncertainties, or weak claims
+- Some company numbers were not disclosed in the available sources.
+- Market size projections vary across sources.
+- No direct case studies for Fortus gate automation were found in the available search results.
+
+## 11. Sources
+- https://fortusgateauto.com/about
+- https://fortusgateauto.com
+- https://www.fortus.ie/solutions
 ```
 
 ## Example Output Sections
@@ -274,7 +284,6 @@ Before pushing this repo publicly:
 
 ## Future Improvements
 
-- Add web search API research
 - Add PDF export
 - Add Streamlit interface
 - Add CRM integration
